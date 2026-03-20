@@ -1,0 +1,60 @@
+body {
+  font-family: "Segoe UI Emoji", "Noto Color Emoji", Arial;
+  background-color: #f5f5f5;
+  margin: 20px;
+}
+
+
+h2 {
+  color: #333;
+}
+
+
+button {
+  padding: 5px 10px;
+  margin: 3px;
+  border: none;
+  background-color: #ff7a00;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #e66a00;
+}
+
+
+#items div {
+  background-color: white;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  box-shadow: 0 0 5px #ccc;
+}
+
+
+#summary div {
+  background-color: #fff;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+
+#totals {
+  background-color: #fff;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+
+#filters button {
+  background-color: #555;
+}
+
+#filters button:hover {
+  background-color: #333;
+}
